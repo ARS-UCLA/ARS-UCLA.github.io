@@ -121,6 +121,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px
 .m{text-align:center}
 .ph{aspect-ratio:1;border-radius:50%;background:#F5C4B3;border:2px dashed #D85A30;display:grid;place-items:center;max-width:180px;margin:0 auto 14px;font-family:Fraunces,serif;font-size:40px;color:#712B13;position:relative}
 .ph::after{content:"Photo";position:absolute;bottom:18%;font:500 12px Inter,sans-serif;color:#993C1D}
+.pic{display:block;width:100%;max-width:180px;aspect-ratio:1;object-fit:cover;border-radius:50%;margin:0 auto 14px;border:3px solid #D85A30}
 .m h3{font-size:20px}
 .m p{font-size:14px;color:var(--soft);margin-top:2px}
 .m .off{color:var(--acc);font-weight:600}
@@ -181,11 +182,11 @@ const people=[
 ["Ishan Vanjara","Founding member"],
 ["Sunny Vinay","Founding member"],
 ["Apurv Gupta","Founding member"],
-["Ryan Chao","Officer",1],
+["Ryan Chao","Officer",1,"photos/ryan-chao.jpg"],
 ["Manav Bedi","Middle Linebacker",1]
 ];
 const ini=n=>n.split(' ').map(w=>w[0]).join('');
-document.getElementById('people').innerHTML=people.map(([n,r,o])=>`<div class="m"><div class="ph">${ini(n)}</div><h3>${n}</h3><p class="${o?'off':''}">${r}</p></div>`).join('');
+document.getElementById('people').innerHTML=people.map(([n,r,o,img])=>`<div class="m">${img?`<img class="pic" src="${img}" alt="${n}">`:`<div class="ph">${ini(n)}</div>`}<h3>${n}</h3><p class="${o?'off':''}">${r}</p></div>`).join('');
 }
 </script>
 </body>
