@@ -184,7 +184,8 @@ const people=[
 ["Sunny Vinay","Founding member",0,"photos/sunny-vinay.jpg"],
 ["Apurv Gupta","Founding member",0,"photos/apurv-gupta.jpg"],
 ["Ryan Chao","Officer",1,"photos/ryan-chao.jpg"],
-["Manav Bedi","Middle Linebacker",1,"photos/manav-bedi.jpg"]
+["Manav Bedi","Middle Linebacker",1,"photos/manav-bedi.jpg"],
+["Salaj Bajaj","Mentorship Director",1,"photos/salaj-bajaj.jpg"]
 ];
 const ini=n=>n.split(' ').map(w=>w[0]).join('');
 document.getElementById('people').innerHTML=people.map(([n,r,o,img])=>`<div class="m">${img?`<img class="pic" src="${img}" alt="${n}">`:`<div class="ph">${ini(n)}</div>`}<h3>${n}</h3><p class="${o?'off':''}">${r}</p></div>`).join('');
