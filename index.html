@@ -127,6 +127,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px
 .m .off{color:var(--acc);font-weight:600}
 .adv{display:grid;grid-template-columns:140px minmax(0,1fr);gap:28px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px;margin-top:56px}
 .adv .ph{max-width:140px;margin:0;font-size:32px}
+@media(max-width:600px){.adv .pic{margin:0 auto!important}}
 .adv h3{font-size:26px;margin:4px 0 8px}
 @media(max-width:600px){.adv{grid-template-columns:minmax(0,1fr);text-align:center}.adv .ph{margin:0 auto}}
 </style>
@@ -135,7 +136,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px
 <h2 style="margin-top:10px">Meet the scholars</h2>
 <div class="grid" id="people"></div>
 <div class="adv">
-<div class="ph">RH</div>
+<img class="pic" src="photos/raul-hinojosa-ojeda.jpg" alt="Professor Raúl Hinojosa-Ojeda" style="max-width:140px;margin:0">
 <div><p class="kicker">Faculty advisor</p><h3>Professor Raúl Hinojosa-Ojeda</h3><p style="color:var(--soft)">Chair of the UCLA Department of Chicana/o and Central American Studies and founding director of the North American Integration and Development (NAID) Center.</p></div>
 </div>
 </div></section>
@@ -177,13 +178,13 @@ footer b{font-family:Fraunces,serif;color:#FAECE7;font-size:18px}
 <script>
 {
 const people=[
-["Anish Velaparthi","Founding member"],
-["Hayden Selvakumar","Founding member"],
-["Ishan Vanjara","Founding member"],
-["Sunny Vinay","Founding member"],
-["Apurv Gupta","Founding member"],
+["Anish Velaparthi","Founding member",0,"photos/anish-velaparthi.jpg"],
+["Hayden Selvakumar","Founding member",0,"photos/hayden-selvakumar.jpg"],
+["Ishan Vanjara","Founding member",0,"photos/ishan-vanjara.jpg"],
+["Sunny Vinay","Founding member",0,"photos/sunny-vinay.jpg"],
+["Apurv Gupta","Founding member",0,"photos/apurv-gupta.jpg"],
 ["Ryan Chao","Officer",1,"photos/ryan-chao.jpg"],
-["Manav Bedi","Middle Linebacker",1]
+["Manav Bedi","Middle Linebacker",1,"photos/manav-bedi.jpg"]
 ];
 const ini=n=>n.split(' ').map(w=>w[0]).join('');
 document.getElementById('people').innerHTML=people.map(([n,r,o,img])=>`<div class="m">${img?`<img class="pic" src="${img}" alt="${n}">`:`<div class="ph">${ini(n)}</div>`}<h3>${n}</h3><p class="${o?'off':''}">${r}</p></div>`).join('');
